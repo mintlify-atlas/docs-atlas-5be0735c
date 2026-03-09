@@ -1,0 +1,162 @@
+{
+  "projectType": "api-service",
+  "projectName": "DaliLM Backend API",
+  "projectDescription": "Enterprise CRM and lead management backend API with commission tracking, WhatsApp integration, and Power BI reporting.",
+  "theme": "sequoia",
+  "primaryColor": "#2563eb",
+  "lightColor": "#3b82f6",
+  "darkColor": "#1e40af",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/database",
+              "concepts/error-handling"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/environment-variables",
+              "deployment/azure-setup"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/auth/overview",
+              "api/auth/sessions"
+            ]
+          },
+          {
+            "group": "Leads Management",
+            "pages": [
+              "api/leads/create-lead",
+              "api/leads/list-leads",
+              "api/leads/update-lead",
+              "api/leads/delete-lead",
+              "api/leads/assign-lead",
+              "api/leads/bulk-operations",
+              "api/leads/export-leads"
+            ]
+          },
+          {
+            "group": "Lead Assignments",
+            "pages": [
+              "api/lead-assignments/reassignment",
+              "api/lead-assignments/history",
+              "api/lead-assignments/orphaned-leads"
+            ]
+          },
+          {
+            "group": "Corporate Leads",
+            "pages": [
+              "api/corporate-leads/create-lead",
+              "api/corporate-leads/update-lead",
+              "api/corporate-leads/validate-document"
+            ]
+          },
+          {
+            "group": "Interactions",
+            "pages": [
+              "api/interactions/create-interaction",
+              "api/interactions/list-interactions",
+              "api/interactions/update-interaction",
+              "api/interactions/client-history"
+            ]
+          },
+          {
+            "group": "Commissions",
+            "pages": [
+              "api/commissions/overview",
+              "api/commissions/commission-plans",
+              "api/commissions/commission-rules",
+              "api/commissions/catalogs",
+              "api/commissions/earned-commissions"
+            ]
+          },
+          {
+            "group": "Users & Profile",
+            "pages": [
+              "api/users/users",
+              "api/users/profile",
+              "api/users/notifications"
+            ]
+          },
+          {
+            "group": "Communications",
+            "pages": [
+              "api/communications/emails",
+              "api/communications/whatsapp",
+              "api/communications/templates"
+            ]
+          },
+          {
+            "group": "Reports",
+            "pages": [
+              "api/reports/overview",
+              "api/reports/workspaces",
+              "api/reports/access-control",
+              "api/reports/powerbi-integration"
+            ]
+          },
+          {
+            "group": "Clients",
+            "pages": [
+              "api/clients/client-status",
+              "api/clients/portfolio"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Lead management and assignment with bulk operations",
+    "Commission plan and rule configuration",
+    "WhatsApp and email communication integration",
+    "Power BI reporting and analytics",
+    "Azure AD/Entra ID authentication",
+    "Corporate and individual lead tracking",
+    "Client interaction history and profiling"
+  ],
+  "publicApiSurface": [
+    "POST /api/leads - Create a new lead",
+    "GET /api/leads - List leads with filtering",
+    "PUT /api/leads/{id} - Update lead details",
+    "DELETE /api/leads/{id} - Delete a lead",
+    "POST /api/leads/assign - Assign lead to user",
+    "POST /api/leads/bulk-assign - Bulk assign leads",
+    "POST /api/interactions - Create interaction",
+    "GET /api/interactions/lead/{id} - Get lead interactions",
+    "POST /api/commission-plans - Create commission plan",
+    "GET /api/commission-plans - List commission plans",
+    "POST /api/commission-rules - Create commission rule",
+    "GET /api/commissions-earned - Get earned commissions",
+    "POST /api/emails/send - Send email",
+    "GET /api/emails - Get emails",
+    "POST /api/whatsapp/send - Send WhatsApp message",
+    "GET /api/reports - List available reports",
+    "GET /api/users/profile - Get user profile",
+    "PUT /api/users/profile - Update user profile"
+  ]
+}
